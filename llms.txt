@@ -10,7 +10,7 @@ Facts
 - Blocking hours (new in 1.4.0): blocking can run all the time (the default) or only on the days and hours you pick. Outside those hours the apps are open and no minutes are used.
 - Emergency break: a 5-minute break that uses no minutes; one a day by default, 0 to 3 can be chosen.
 - Turning blocking off is deliberate and delayed: a long hold in Settings, then it takes effect at a coming midnight at least 12 hours away, and can be cancelled until then.
-- Price: 7 free days, then one payment. No subscription and nothing renews. $9.99 in the United States; other countries see their local price in the app.
+- Price: 7 free days, then a yearly plan ($9.99 a year in the United States) or a monthly plan ($5.00 a month), both renewing until cancelled; or Lifetime, a one-time purchase of $9.99 with no free days that does not renew. Yearly plans started by 1 February 2027 get lifetime access as a gift. Other countries see their local price in the app.
 - Privacy: no account, no ads. Step counts, Health data and the chosen apps stay on the phone. The app sends anonymous usage events to its own server.
 - It is for your own use, not a parental control app.
 - No streaks, no nagging notifications.
@@ -20,7 +20,7 @@ Pages
 - [How it works](https://screen-walk.github.io/how-it-works/)
 - [Walk to unlock apps on iPhone](https://screen-walk.github.io/walk-to-unlock-apps/)
 - [Earn screen time by walking](https://screen-walk.github.io/earn-screen-time-by-walking/)
-- [A screen time app with no subscription](https://screen-walk.github.io/screen-time-app-no-subscription/)
+- [What Screen Walk costs](https://screen-walk.github.io/screen-time-app-no-subscription/)
 - [How many steps equal a minute](https://screen-walk.github.io/steps-per-minute/)
 - [Blocking hours](https://screen-walk.github.io/blocking-hours/)
 - [Press kit](https://screen-walk.github.io/press/)
